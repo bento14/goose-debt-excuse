@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""One Line: The Funniest Excuse for Being Late -- make.fun entry.
+"""One Line: The Funniest Excuse for Being Late -- make.fun entry v2.
 
-Writes exactly one line to /output/entry.txt. The excuse is a concrete,
-absurd scene delivered deadpan: a goose waiting by the car like a debt
-collector, and the narrator too cowardly to go outside -- the excuse
-nobody would dare say out loud. No stock traffic/alarm/overslept gag,
-no explanation, no second joke competing with the first.
+Writes exactly one line to /output/entry.txt. The excuse is one instant
+picture delivered deadpan: an apology offered to a mannequin, then a
+patient wait for its forgiveness -- the confession nobody would dare say
+out loud, with the punchline on the last word. No stock traffic/alarm/
+overslept gag, no explanation, no second joke competing with the first.
 
 Deterministic, zero dependencies, no network, no input files.
 """
 
 from pathlib import Path
 
-LINE = "Sorry, a goose stood by my car like I owed it money, so I stayed inside."
+LINE = "Sorry, I apologized to a mannequin and waited for forgiveness."
 OUT = Path("/output/entry.txt")
 
 
