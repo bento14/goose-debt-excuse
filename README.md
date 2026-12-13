@@ -12,14 +12,16 @@ Entry for the make.fun bounty
 `main.py` (zero dependencies, deterministic) writes one line to
 `/output/entry.txt`:
 
-> Sorry, a goose stood by my car like I owed it money, so I stayed inside.
+> Sorry, I apologized to a mannequin and waited for forgiveness.
 
 ## Why this line
 
 Built to the judge's criteria, in order: (1) one funny excuse for being
-late, a single line; (2) the scene lands in two seconds — goose, car,
-debt-collector stare; (3) specific and absurd rather than a stock
-traffic/alarm/overslept excuse; (4) deadpan cowardice nobody would dare
-admit out loud, with no winking or explanation; (5) short and clean, no
-second joke competing with the first. Chosen from 30 candidates by
-head-to-head comparison sliced on those criteria.
+late, a single line; (2) the scene lands in two seconds — mannequin,
+apology, patient wait — with the punchline on the last word; (3) specific
+and absurd rather than a stock traffic/alarm/overslept excuse; (4) deadpan
+confession nobody would dare admit out loud, with no winking or
+explanation; (5) short and clean at 62 characters, no second joke
+competing with the first. Chosen from 30 candidates by head-to-head
+comparison sliced on those criteria, and gated against the previous
+version before submitting.
